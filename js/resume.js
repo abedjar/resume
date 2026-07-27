@@ -246,6 +246,15 @@ var resume = {
         mainDuty: "Provide support to worldwide instructors through  delivering in-person or virtual presentations, conducting faculty trainings, offering consultations via email, phone, or Zoom,  creating content such as blog posts, whitepapers, or videos, and contributing to product development by participating in beta tests and offering feedback.",
         dutiesF: [],
         duteisS: [],
+    },{
+        date: "AUG 2023- AUG 2025",
+        position: "Technology Consultant",
+        company: "Rights and Responsibilities Awareness Initiative",
+        city: "London, ON",
+        country: "Canada",
+        mainDuty: "Provided technology consulting by assessing organizational needs, implementing IT solutions, and delivering technical support to improve operational efficiency and achieve nonprofit goals.",
+        dutiesF: [],
+        duteisS: [],
     },
                  {
         date: "SEP 2017-Present",
