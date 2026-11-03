@@ -57,6 +57,11 @@ var resume = {
     },
     ],
     publications: [{
+        title: "MAPeR^2: Multi-Turn Memory-Augmented Agentic-AI Paradigm for Personalized Residential Energy Recommendations",
+        author: "Jaradat, Abdelkareem and Alarbi, Muhamed and Lutfiyya, Hanan and Haque, Anwar",
+        journal: "EEE 12th World Forum on Internet of Things (WF-IoT) 2026",
+        date: "2026"
+    },{
         title: "HYDROSAFE: A Hybrid Deterministic-Probabilistic Model for Synthetic Appliance Profiles Generation",
         author: "Jaradat, Abdelkareem and Alarbi, Muhamed and Lutfiyya, Hanan and Haque, Anwar",
         journal: "MDPI Sensors 24.17 (2024): 5619.",
@@ -248,7 +253,7 @@ var resume = {
         duteisS: [],
     },
                  {
-        date: "SEP 2017-Present",
+        date: "SEP 2017-Nov 2025",
         position: "Graduate Teaching and Research Assistant",
         company: "Western University (UWO)",
         city: "London, ON",
