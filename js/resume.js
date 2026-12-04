@@ -56,10 +56,27 @@ var resume = {
         rank: "96.79%",
     },
     ],
-    publications: [{
+    publications: [
+        {
+        title: "Multi-Turn Memory-Augmented Agents for Human-in-the-Loop Residential Demand Response",
+        author: "Jaradat, Abdelkareem and Alarbi, Muhamed and Lutfiyya, Hanan and Haque, Anwar",
+        journal: "IEEE Transactions on Consumer Electronics [review]",
+        date: "2026"
+    },   {
+        title: "LINGUA: AI-Driven Intent-Aware Scheduling for the Cloud-Edge Continuum",
+        author: "Alarbi, Muhamed and Jaradat, Abdelkareem and Lutfiyya, Hanan and Haque, Anwar",
+        journal: "IEEE Transactions on Cloud Computing [review]",
+        date: "2026"
+    }, {
+        title: "I-PACE: Intelligent Protocol Adaptation for the Cloud-Edge Continuum over 5G",
+        author: "Alarbi, Muhamed and Jaradat, Abdelkareem and Lutfiyya, Hanan and Haque, Anwar",
+        journal: "IEEE Network Operations and Management Symposium (NOMS) [review]",
+        date: "2026"
+    },
+    {
         title: "MAPeR^2: Multi-Turn Memory-Augmented Agentic-AI Paradigm for Personalized Residential Energy Recommendations",
         author: "Jaradat, Abdelkareem and Alarbi, Muhamed and Lutfiyya, Hanan and Haque, Anwar",
-        journal: "EEE 12th World Forum on Internet of Things (WF-IoT) 2026",
+        journal: "IEEE 12th World Forum on Internet of Things (WF-IoT) 2026",
         date: "2026"
     },{
         title: "HYDROSAFE: A Hybrid Deterministic-Probabilistic Model for Synthetic Appliance Profiles Generation",
