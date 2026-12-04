@@ -121,6 +121,47 @@
             </section>
             <!--
             -------------------------------------------------------
+                            publications
+            -------------------------------------------------------
+            -->
+            <section>
+                <article>
+                    <h1>
+                        publications
+                    </h1>
+                </article>
+                <article class=" mb-3" v-for="item in publications">
+                    <aside class="date">
+                        {{item.date}}
+                    </aside>
+                    <div class="content">
+                        <b> {{item.title}}</b>, {{item.author}}, in {{item.journal}}, {{item.city}}, {{item.country}}
+                    </div>
+                </article>
+            </section>
+            <!--
+            -------------------------------------------------------
+                            talks
+            -------------------------------------------------------
+            -->
+            <section>
+                <article>
+                    <h1>
+                        talks
+                    </h1>
+                </article>
+                <article class=" mb-3" v-for="item in talks">
+                    <aside class="date">
+                        {{item.date}}
+                    </aside>
+                    <div class="content">
+                        <b> {{item.title}}</b>, {{item.location}}
+                    </div>
+                </article>
+            </section>
+            
+            <!--
+            -------------------------------------------------------
                             certificates
             -------------------------------------------------------
             -->
@@ -213,46 +254,7 @@
                     </div>
                 </article>
             </section> -->
-            <!--
-            -------------------------------------------------------
-                            publications
-            -------------------------------------------------------
-            -->
-            <section>
-                <article>
-                    <h1>
-                        publications
-                    </h1>
-                </article>
-                <article class=" mb-3" v-for="item in publications">
-                    <aside class="date">
-                        {{item.date}}
-                    </aside>
-                    <div class="content">
-                        <b> {{item.title}}</b>, {{item.author}}, in {{item.journal}}, {{item.city}}, {{item.country}}
-                    </div>
-                </article>
-            </section>
-            <!--
-            -------------------------------------------------------
-                            talks
-            -------------------------------------------------------
-            -->
-            <section>
-                <article>
-                    <h1>
-                        talks
-                    </h1>
-                </article>
-                <article class=" mb-3" v-for="item in talks">
-                    <aside class="date">
-                        {{item.date}}
-                    </aside>
-                    <div class="content">
-                        <b> {{item.title}}</b>, {{item.location}}
-                    </div>
-                </article>
-            </section>
+            
             
             <!--
             -------------------------------------------------------
