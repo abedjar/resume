@@ -176,7 +176,7 @@ var resume = {
     },
     ],
     awards: [{
-        date: "APR 2021",
+        date: "APR 2023",
         name: "SmartNets23 Best paper award",
         reason: "Best paper award",
         url: "https://smartnets.ieee.tn/",
